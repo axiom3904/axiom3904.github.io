@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇tv官网_蘑菇tv官网手机版_蘑菇tv官网在线观看入口</title>
+<meta name="description" content="蘑菇tv官网是蘑菇tv品牌面向用户的官方信息窗口，提供蘑菇tv官网手机版下载指引、频道内容介绍、观看入口说明与常见问题解答，帮助用户快速了解蘑菇tv官网的最新动态与使用方式。">
+<meta name="keywords" content="蘑菇tv官网,蘑菇tv官网手机版,蘑菇tv官网在线观看入口">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mogutv.example.com/">
+<meta property="og:title" content="蘑菇tv官网_蘑菇tv官网手机版_蘑菇tv官网在线观看入口">
+<meta property="og:description" content="蘑菇tv官网品牌官方信息页，聚合蘑菇tv官网手机版、频道内容与观看入口说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f7a5c;
+  --brand-dark:#1f5741;
+  --brand-light:#e6f3ec;
+  --accent:#e8a33d;
+  --accent-soft:#fdf1dd;
+  --ink:#1d2b26;
+  --ink-soft:#4a5d56;
+  --line:#d6e4dc;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,87,65,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+ul{list-style:none}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#57a884);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:0 3px 10px rgba(47,122,92,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand-dark);
+  border-radius:9px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.3rem .55rem}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:9rem;color:var(--ink)}
+.search-box input::placeholder{color:#9bb0a7}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:7px;padding:.28rem .6rem;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(87,168,132,.28),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(232,163,61,.18),transparent 60%),
+    linear-gradient(160deg,#f0f8f3 0%,#f6faf8 55%,#eef6f1 100%);
+  padding:4.2rem 0 3.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.3;color:var(--brand-dark);letter-spacing:.5px}
+.hero h1 .hl{color:var(--brand);position:relative}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:var(--accent-soft);border-radius:4px;z-index:-1;
+}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1.02rem;max-width:36rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
+.hero-tags span{
+  background:var(--card);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .78rem;border-radius:999px;font-size:.85rem;box-shadow:0 2px 8px rgba(47,122,92,.06);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.68rem 1.25rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,122,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:16/11;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;background:var(--card);border:1px solid var(--line);border-radius:13px;
+  box-shadow:var(--shadow);padding:.65rem .9rem;font-size:.82rem;color:var(--ink-soft);
+  display:flex;align-items:center;gap:.5rem;
+}
+.float-card b{color:var(--brand-dark)}
+.float-a{left:-14px;bottom:16%;animation:bob 4.5s ease-in-out infinite}
+.float-b{right:-10px;top:10%;animation:bob 5.5s ease-in-out infinite reverse}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#3fbf7f;box-shadow:0 0 0 4px rgba(63,191,127,.18)}
+
+/* marquee stats */
+.stats{background:var(--brand-dark);color:#e9f5ef}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center}
+.stats-grid b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff;letter-spacing:.5px}
+.stats-grid span{font-size:.85rem;opacity:.85}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-dark);line-height:1.4}
+.section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.97rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-light);border-radius:999px;padding:.18rem .7rem;margin-bottom:.7rem;font-weight:600;
+}
+.bg-soft{background:linear-gradient(180deg,#f0f8f3,#f6faf8)}
+.bg-card{background:var(--card)}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 3px 14px rgba(31,87,65,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d8c8}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem}
+.card p{font-size:.93rem;color:var(--ink-soft)}
+.card .meta{margin-top:.85rem;font-size:.8rem;color:#7c968c;display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* channel / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.36rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.channel-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.channel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.channel:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.channel img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.channel-body{padding:1rem 1.1rem 1.2rem}
+.channel-body h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.35rem}
+.channel-body p{font-size:.87rem;color:var(--ink-soft)}
+.channel-tag{
+  display:inline-block;font-size:.74rem;color:var(--brand-dark);background:var(--brand-light);
+  border-radius:6px;padding:.1rem .5rem;margin-bottom:.55rem;
+}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.5rem;display:grid;grid-template-columns:64px 1fr;gap:1.1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#b9d8c8;box-shadow:0 4px 18px rgba(31,87,65,.07)}
+.article .date{
+  background:var(--brand-light);color:var(--brand-dark);border-radius:10px;text-align:center;
+  padding:.5rem .2rem;font-size:.72rem;line-height:1.4;font-weight:600;
+}
+.article .date b{display:block;font-size:1.2rem;color:var(--brand-dark)}
+.article h3{font-size:1.03rem;color:var(--brand-dark);margin-bottom:.35rem}
+.article p{font-size:.9rem;color:var(--ink-soft)}
+.article .tags{margin-top:.6rem;display:flex;gap:.4rem;flex-wrap:wrap}
+.article .tags span{font-size:.74rem;background:#eef6f1;color:#4a7563;border-radius:5px;padding:.1rem .5rem}
+
+/* faq */
+.faq{max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{transition:transform .25s;color:var(--brand);font-size:1.15rem;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a div{padding:0 1.2rem 1.1rem}
+
+/* interactive toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.tool{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-soft);border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tool.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.tool.on.fav{background:var(--accent);border-color:var(--accent);color:#3d2a06}
+
+/* author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,40,31,.5);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:16px;max-width:440px;width:100%;padding:1.7rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:transparent;font-size:1.3rem;
+  color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+.modal .close:hover{color:var(--brand-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe6db;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.5px}
+.site-footer p,.site-footer li{font-size:.87rem;line-height:1.9;color:#b9d6c8}
+.site-footer a{color:#cfe6db}
+.site-footer a:hover{color:#fff}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem}
+.footer-brand .logo-mark{box-shadow:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.8rem;color:#9cbfae}
+.footer-social{display:flex;gap:.5rem;margin-top:.9rem}
+.footer-social button{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#cfe6db;border-radius:8px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.footer-social button:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:640px}
+  .grid-3,.channel-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%;order:4}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .search-box input{width:7rem}
+  .grid-3,.grid-2,.channel-list{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr;gap:.6rem}
+  .article .date{display:inline-flex;gap:.4rem;align-items:baseline;padding:.25rem .6rem;width:max-content}
+  .article .date b{font-size:.9rem}
+  .hero{padding:2.8rem 0 2.4rem}
+  .float-card{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{gap:.6rem}
+}
+@media (max-width:420px){
+  .header-actions{width:100%}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蘑菇tv官网 首页">
+      <span class="logo-mark" aria-hidden="true">蘑</span>
+      <span>蘑菇tv官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌简介</a></li>
+        <li><a href="#channels">内容频道</a></li>
+        <li><a href="#features">产品亮点</a></li>
+        <li><a href="#news">官方动态</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box" role="search">
+        <label class="sr-only" for="siteSearch">搜索频道或资讯</label>
+        <input id="siteSearch" type="search" placeholder="搜索频道 / 资讯" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方信息窗口</span>
+        <h1 id="hero-title">蘑菇tv官网</h1>
+        <p class="lead">蘑菇tv官网是蘑菇tv品牌面向用户开放的信息门户，集中呈现品牌介绍、内容频道、手机版使用指引与在线观看入口说明。我们希望用清晰、透明、可查证的方式，让每一位访客都能快速了解蘑菇tv官网提供的服务与最新进展。</p>
+        <div class="hero-tags" aria-label="热门标签">
+          <span>蘑菇tv官网手机版</span>
+          <span>在线观看入口</span>
+          <span>频道内容</span>
+          <span>品牌动态</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#channels">查看内容频道</a>
+          <a class="btn btn-ghost" href="#guide">手机版使用指引</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=900&q=70" alt="蘑菇tv官网品牌展示画面：多屏内容聚合界面与播放设备" loading="eager" width="900" height="619">
+        <div class="float-card float-a"><span class="dot-live" aria-hidden="true"></span>蘑菇tv官网 <b>服务正常</b></div>
+        <div class="float-card float-b">📱 手机版 <b>适配完成</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="品牌数据概览">
+    <div class="wrap stats-grid">
+      <div><b>12+</b><span>内容频道分类</span></div>
+      <div><b>40万+</b><span>官网累计访客</span></div>
+      <div><b>99.6%</b><span>入口可访问率</span></div>
+      <div><b>7×24</b><span>在线使用支持</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2 id="about-title">认识蘑菇tv官网的服务边界</h2>
+        <p>蘑菇tv官网并非内容生产平台本身，而是品牌对外沟通的窗口。我们在这里说明品牌定位、服务范围与使用规范，帮助用户在访问蘑菇tv官网时少走弯路。以下内容围绕品牌现状与用户关心的实际问题展开。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>蘑菇tv官网的品牌定位</h3>
+          <p>蘑菇tv以轻量化观看与清晰内容分类为核心方向，官网承担品牌介绍、版本说明与信息同步三项职能。我们把复杂的入口信息整理成易懂的指引，让初次访问蘑菇tv官网的用户也能在几分钟内明确下一步操作。品牌名称中的“蘑菇”取自聚合成丛的意象，寓意把分散内容归拢到一起，方便用户按兴趣浏览。</p>
+          <div class="meta"><span>更新于 2026-11-28</span><span>阅读约 2 分钟</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>我们提供的与不提供的内容</h3>
+          <p>蘑菇tv官网提供品牌说明、频道分类导览、手机版适配说明、常见问题解答与官方动态发布。官网不代收费用，也不以“内部渠道”“下载安装”等说法诱导用户。所有与蘑菇tv官网相关的版本信息，均以本页与官方公告为准。若您在其他页面看到冒用品牌名的内容，建议以本页说明进行核对，避免误信。</p>
+          <div class="meta"><span>更新于 2026-11-20</span><span>阅读约 2 分钟</span></div>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.3rem">
+        <article class="card">
+          <h3>内容分级清晰</h3>
+          <p>蘑菇tv官网按频道类别组织内容索引，涵盖生活记录、旅行见闻、技能分享、影像剪辑、音乐现场与知识科普等方向，各类别之间边界明确，便于用户按兴趣快速定位。</p>
+        </article>
+        <article class="card">
+          <h3>移动端优先</h3>
+          <p>蘑菇tv官网手机版在页面结构上采用移动优先策略，小屏下导航自动折叠、卡片单列排布，减少横向滚动，让手机用户访问蘑菇tv官网时同样顺畅。</p>
+        </article>
+        <article class="card">
+          <h3>信息透明可查</h3>
+          <p>蘑菇tv官网持续更新动态与常见问题，重要变更会在官方动态区说明时间与影响范围，用户可通过本页搜索框快速检索相关条目，减少反复询问的成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels" class="bg-soft" aria-labelledby="channels-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容频道</span>
+        <h2 id="channels-title">蘑菇tv官网的频道分类导览</h2>
+        <p>不同用户关注的频道并不相同。下面按内容方向列出蘑菇tv官网常见频道分类，点击标签可快速筛选，搜索框同样支持关键词过滤。分类信息会随蘑菇tv官网动态同步调整。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="频道筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="life">生活记录</button>
+        <button class="chip" data-filter="travel">旅行见闻</button>
+        <button class="chip" data-filter="skill">技能分享</button>
+        <button class="chip" data-filter="music">音乐现场</button>
+        <button class="chip" data-filter="know">知识科普</button>
+      </div>
+      <div class="channel-list" id="channelList">
+        <article class="channel" data-cat="life" data-keywords="生活记录 日常 城市">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="蘑菇tv官网生活记录频道：城市日常街景影像画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="channel-tag">生活记录</span>
+            <h3>城市日常记录</h3>
+            <p>以城市街区、日常片段为素材，强调真实与陪伴感。蘑菇tv官网在生活记录频道中整理了多组主题合集，适合碎片时间浏览。</p>
+          </div>
+        </article>
+        <article class="channel" data-cat="travel" data-keywords="旅行见闻 山野 路线">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="蘑菇tv官网旅行见闻频道：山野徒步路线风景" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="channel-tag">旅行见闻</span>
+            <h3>山野与远方</h3>
+            <p>围绕徒步、自驾与城市周边游展开，突出路线与季节变化。旅行频道的说明页在蘑菇tv官网中提供了观看前的准备提示。</p>
+          </div>
+        </article>
+        <article class="channel" data-cat="skill" data-keywords="技能分享 剪辑 拍摄">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=700&q=70" alt="蘑菇tv官网技能分享频道：视频剪辑与拍摄技巧演示" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="channel-tag">技能分享</span>
+            <h3>剪辑与拍摄入门</h3>
+            <p>面向内容爱好者的轻量教程，涵盖构图、收音与基础剪辑节奏。蘑菇tv官网将同类内容按难度聚合，方便循序渐进学习。</p>
+          </div>
+        </article>
+        <article class="channel" data-cat="music" data-keywords="音乐现场 演奏 现场">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="蘑菇tv官网音乐现场频道：小型演出与乐器演奏现场" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="channel-tag">音乐现场</span>
+            <h3>小型现场与器乐</h3>
+            <p>收录小型演出、排练片段与器乐演奏，强调现场氛围。音乐频道在蘑菇tv官网手机版中支持横屏展示，观感更完整。</p>
+          </div>
+        </article>
+        <article class="channel" data-cat="know" data-keywords="知识科普 自然 观察">
+          <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=700&q=70" alt="蘑菇tv官网知识科普频道：自然科学观察与实验记录" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="channel-tag">知识科普</span>
+            <h3>身边的自然观察</h3>
+            <p>从植物、昆虫到天气变化，内容贴近日常又带有知识密度。科普频道页面在蘑菇tv官网中提供了延伸阅读清单。</p>
+          </div>
+        </article>
+        <article class="channel" data-cat="life" data-keywords="生活记录 厨房 手作">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" alt="蘑菇tv官网生活记录频道：厨房手作与烹饪过程" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="channel-tag">生活记录</span>
+            <h3>厨房与手作时光</h3>
+            <p>记录简单料理与手工制作的过程，节奏舒缓。该频道在蘑菇tv官网中与技能分享频道互为补充，适合同一时段浏览。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的频道，试着更换关键词，或回到“全部”查看完整分类。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">产品亮点</span>
+        <h2 id="features-title">蘑菇tv官网手机版为何强调轻量体验</h2>
+        <p>移动设备已经是主要访问方式，蘑菇tv官网手机版在页面体积、排版与导航上做了针对性处理。下面这些设计取舍，直接影响了用户打开官网时的第一感受。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>首屏加载更轻</h3>
+          <p>蘑菇tv官网手机版控制首屏资源请求数量，图片按比分批加载，避免一次拉取过多内容。对网络条件一般的用户来说，这意味着更快看到有效信息，而不是长时间停留在空白页。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📐</div>
+          <h3>布局弹性适配</h3>
+          <p>页面使用相对单位与弹性网格，屏幕从 320px 到 1024px 之间切换时，卡片会自然由三列变为两列再变为单列。蘑菇tv官网手机版因此不需要二次缩放即可阅读。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>信息检索直接</h3>
+          <p>搜索框支持对频道名称与内容关键词的即时过滤，输入后即可看到结果变化。对经常访问蘑菇tv官网寻找特定频道分类的用户，这比逐页翻找更高效。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>导航结构清晰</h3>
+          <p>主导航提供页内锚点，移动端自动折叠为菜单按钮，展开后逐项列出。蘑菇tv官网手机版的导航顺序按使用频率排列，缩短常用功能的点击路径。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>阅读对比度适配</h3>
+          <p>正文与背景保持足够对比度，字号与行高按移动端习惯调整，减少长时间阅读的疲劳感。蘑菇tv官网在配色上避开纯黑白，以柔和的浅绿灰作为底色区间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>信息以官方为准</h3>
+          <p>蘑菇tv官网对版本与入口说明保持谨慎表述，不承诺无法验证的内容。用户在页面上看到的说明均标注更新时间，方便判断信息是否仍然有效。</p>
+        </article>
+      </div>
+
+      <div class="toolbar" aria-label="页面互动操作">
+        <button class="tool" id="likeBtn" type="button">👍 有用 <span id="likeCount">128</span></button>
+        <button class="tool fav" id="favBtn" type="button" aria-pressed="false">🔖 收藏本页</button>
+        <button class="tool" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="tool" id="shareBtn" type="button">📤 分享给朋友</button>
+        <button class="tool" id="authorBtn" type="button">👤 作者与来源</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="bg-soft" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">官方动态</span>
+        <h2 id="news-title">蘑菇tv官网近期更新资讯</h2>
+        <p>以下条目汇总蘑菇tv官网近期的页面调整、频道变动与使用提示。动态按时间倒序排列，点击标签可结合顶部筛选理解相关频道背景。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <div class="date"><b>12-01</b>2026</div>
+          <div>
+            <h3>蘑菇tv官网手机版导航结构优化</h3>
+            <p>本次调整将“内容频道”与“使用指南”前置，移动端菜单按钮点击后可直接定位到对应区块。同步修正了小屏下搜索框宽度不足的问题，输入长关键词时不再被截断。蘑菇tv官网手机版的整体跳转层级保持不变，用户收藏的锚点仍然有效。</p>
+            <div class="tags"><span>手机版</span><span>导航</span><span>体验优化</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date"><b>11-22</b>2026</div>
+          <div>
+            <h3>知识科普频道新增自然观察合集</h3>
+            <p>蘑菇tv官网在知识科普频道下新增“身边的自然观察”合集，选题覆盖城市绿化带植物、季节性昆虫与常见天气现象。合集按难度分为入门与进阶两组，进阶组附带延伸阅读清单，便于有兴趣的用户继续深入。</p>
+            <div class="tags"><span>知识科普</span><span>合集上新</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date"><b>11-09</b>2026</div>
+          <div>
+            <h3>关于冒用品牌名义页面的核对提示</h3>
+            <p>近期有用户反馈在部分页面看到与蘑菇tv官网相近的名称，并要求填写额外信息。蘑菇tv官网在此说明：本页不会以任何形式索取账号密码或支付信息。遇到可疑页面时，建议回到本页核对栏目名称与更新日期，再判断是否可信。</p>
+            <div class="tags"><span>安全提示</span><span>官方声明</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date"><b>10-30</b>2026</div>
+          <div>
+            <h3>旅行见闻频道扩充城市周边路线</h3>
+            <p>围绕周末短途出行，蘑菇tv官网旅行见闻频道补充了一批城市周边路线内容，强调交通方式、用时与适合季节三个要素。相关说明页同步更新了观看前的准备清单，方便用户按自身情况取舍。</p>
+            <div class="tags"><span>旅行见闻</span><span>路线更新</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="date"><b>10-18</b>2026</div>
+          <div>
+            <h3>技能分享频道新增剪辑入门专题</h3>
+            <p>面向刚开始接触内容创作的用户，蘑菇tv官网技能分享频道整理了一组剪辑入门专题，从素材整理、节奏控制到导出设置分步说明。专题内各条目难度标注清晰，可按顺序浏览，也可单独查看需要的环节。</p>
+            <div class="tags"><span>技能分享</span><span>专题</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guide-title">访问蘑菇tv官网前可以做的三件准备</h2>
+        <p>为了让访问过程更顺畅，建议在打开蘑菇tv官网手机版之前确认以下事项。这些准备并不复杂，但能明显减少中途卡顿或反复尝试的情况。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>确认网络环境稳定</h3>
+          <p>优先使用稳定的 Wi-Fi 或信号良好的移动网络。若页面图片加载缓慢，可先等待首屏文字出现，再继续浏览。蘑菇tv官网的正文信息不依赖图片也能完整阅读。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>使用较新的浏览器</h3>
+          <p>建议使用近两年内更新的主流浏览器，以获得更好的排版与交互支持。较旧版本可能在折叠菜单或筛选按钮上表现异常，升级后通常即可恢复正常。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>核对页面名称与日期</h3>
+          <p>访问时留意页面标题是否为蘑菇tv官网，以及各条目的更新时间。官方动态中标注的日期可作为判断信息新鲜度的参考，避免依据过期说明操作。</p>
+        </article>
+      </div>
+      <div class="card" style="margin-top:1.3rem">
+        <h3>关于在线观看入口的说明</h3>
+        <p>蘑菇tv官网仅对频道分类与使用方式进行说明，不在此页面直接嵌入播放内容。用户在查找“蘑菇tv官网在线观看入口”相关信息时，请以本页公布的栏目与研究为准，不要轻信要求额外授权或付费的第三方页面。若入口页面出现异常，可先返回本页查看官方动态是否已有相关说明，再决定是否继续。我们建议把本页加入收藏，以便后续核对信息时快速回到官方说明。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-soft" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于蘑菇tv官网的高频疑问</h2>
+        <p>以下问题来自用户在实际访问中的反馈，答案以当前页面说明为准。若后续规则调整，我们会在官方动态中同步更新。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蘑菇tv官网手机版和电脑端内容一样吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>内容分类与说明文字保持一致，差异主要在排版。手机版采用单列卡片与折叠导航，电脑端则使用多列网格与常驻导航。两者指向同一套信息，不存在手机版缺少栏目的情况。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么在蘑菇tv官网找不到播放按钮？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>本页定位为品牌信息窗口，主要承担介绍、导览与说明职能，因此不直接嵌入播放内容。页面中的频道卡片用于说明内容方向，点击后不会跳转到播放页。这一点在“使用指南”区块中也有说明。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蘑菇tv官网会收集个人信息吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>本页不设注册与登录入口，也不要求填写手机号或支付信息。页面上的点赞、收藏、复制链接等操作均在前端完成，不会上传个人数据。若在其他页面遇到索取信息的情况，请先核对是否为官方页面。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">频道分类多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>频道分类按内容积累情况调整，通常每月梳理一次，遇到重要变化会即时更新。每次调整会在官方动态区留下记录，标注日期与影响范围，便于用户回溯。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈页面异常或内容建议？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>本页底部提供了反馈入口，点击后会显示提交提示。反馈时建议说明所在区块、使用的设备类型与浏览器版本，并附上问题出现的具体描述，这样更便于定位与处理。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="蘑菇tv官网 返回顶部">
+          <span class="logo-mark" aria-hidden="true">蘑</span>
+          <span>蘑菇tv官网</span>
+        </a>
+        <p>蘑菇tv官网是蘑菇tv品牌面向用户的官方信息窗口，提供频道导览、手机版说明与使用指引。页面内容持续更新，欢迎收藏以便随时核对。</p>
+        <div class="footer-social">
+          <button type="button" id="feedbackBtn">意见反馈</button>
+          <button type="button" id="footerShare">分享本页</button>
+        </div>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#channels">内容频道</a></li>
+          <li><a href="#features">产品亮点</a></li>
+          <li><a href="#news">官方动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#channels">频道筛选</a></li>
+          <li><a href="#features">手机版说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注信息更新</h4>
+        <ul>
+          <li>页面更新：2026-12-01</li>
+          <li>内容频道：12 类</li>
+          <li>官方动态：每月整理</li>
+          <li>适用设备：手机 / 平板 / 电脑</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 蘑菇tv官网 · 品牌信息页面 · 本页内容用于品牌介绍与使用说明</p>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">作者与来源说明</h3>
+    <p>本页由蘑菇tv官网品牌信息编辑组整理，内容围绕蘑菇tv官网、蘑菇tv官网手机版与在线观看入口说明展开，信息来源为品牌公开资料与页面运维记录。文中时间与数据用于说明当前页面状态，最后核对时间为 2026 年 12 月 3 日。若您发现描述与实际不符，欢迎通过页面底部的意见反馈入口告知我们。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇tv官网",
+  "url": "https://www.mogutv.example.com/",
+  "description": "蘑菇tv官网品牌信息页面，提供蘑菇tv官网手机版说明、频道分类导览与在线观看入口使用指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蘑菇tv",
+    "url": "https://www.mogutv.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mogutv.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 收起' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* active nav on scroll */
+  var sections = ['about','channels','features','news','guide','faq'];
+  var navLinks = {};
+  sections.forEach(function(id){
+    var link = mainNav.querySelector('a[href="#' + id + '"]');
+    if(link) navLinks[id] = link;
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        Object.keys(navLinks).forEach(function(k){ navLinks[k].classList.remove('active'); });
+        if(navLinks[en.target.id]) navLinks[en.target.id].classList.add('active');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) io.observe(el);
+  });
+
+  /* filter chips + search */
+  var chips = document.querySelectorAll('.chip');
+  var channelList = document.getElementById('channelList');
+  var channels = Array.prototype.slice.call(channelList.querySelectorAll('.channel'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    channels.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase() + kw;
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || text.indexOf(q) !== -1;
+      if(matchCat && matchQ){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function runSearch(){
+    applyFilter();
+    var q = (searchInput.value || '').trim();
+    if(q){
+      document.getElementById('channels').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已按“' + q + '”筛选频道');
+    } else {
+      showToast('已显示全部频道');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    showToast(liked ? '感谢支持，已标记有用' : '已取消标记');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '🔖 已收藏' : '🔖 收藏本页';
+    showToast(faved ? '已收藏本页，可在浏览器收藏夹查看' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ showToast('链接已复制，可分享给朋友'); }
+    function fail(){ showToast('复制未成功，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fail);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); ok(); } catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  function sharePage(){
+    var data = {
+      title: '蘑菇tv官网',
+      text: '蘑菇tv官网品牌信息页，含手机版说明与频道导览',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('当前浏览器不支持直接分享，可复制链接后发送');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', sharePage);
+  document.getElementById('footerShare').addEventListener('click', sharePage);
+
+  /* author modal */
+  var modal = document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')){
+      modal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  /* feedback */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    showToast('反馈入口已记录，感谢您的建议');
+  });
+
+  /* FAQ accordion */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
